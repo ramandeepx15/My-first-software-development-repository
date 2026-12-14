@@ -1,0 +1,17 @@
+[
+  {
+    "time": "2026-12-14 22:54",
+    "tool": "Password generator",
+    "result": "Generated a 55-character password"
+  },
+  {
+    "time": "2026-12-14 22:55",
+    "tool": "Text analyser",
+    "result": "Analysed text with 4 words"
+  },
+  {
+    "time": "2026-12-14 22:55",
+    "tool": "Dice roll simulator",
+    "result": "Rolled 4d4 100 times, average 10.01"
+  }
+]
